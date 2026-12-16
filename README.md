@@ -28,8 +28,8 @@ Compartiendo mis proyectos y evolución en GitHub.
 - 🎰 **OOP Casino Simulation** → progresión completa aplicando Programación Orientada a Objetos (OOP) en Python  
   🔗 [Ver proyecto](https://github.com/guillegiuu/python-mini-projects/tree/main/mini-projects/python-oop-projects)
 
-- 🧭 **The Boredless Tourist** → sistema de recomendación dinámico basado en preferencias del usuario  
-  🔗 [Ver proyecto](https://github.com/guillegiuu/python-mini-projects/tree/main/mini-projects/boredless-tourist)
+- 🍝 **Basta Fazoolin' — Restaurant Management System** → sistema de gestión de restaurantes aplicando POO, composición de objetos y cálculo de facturas  
+  🔗 [Ver proyecto](https://github.com/guillegiuu/python-mini-projects/tree/main/mini-projects/basta-fazoolin)
 
 
 📁 [Ver todos los proyectos](https://github.com/guillegiuu/python-mini-projects)
